@@ -1,0 +1,9 @@
+✅ GOOGLE SHEETS SOURCE OF TRUTH - READY
+
+Sheet ID: 1cU1rLV9kOcAvQrk7K0DtTMHUvTzDaStALgrwh9PP_kI
+Account: support@payutech.pro
+Tabs: SETTINGS, POSTS, COMMENTS, ANALYTICS, RUN_LOG
+
+Verify Rule: write → read-back RUN_LOG → read-back POSTS → read-back SETTINGS → DONE
+
+All smoke tests PASSED. crm_agent is ready for production use.
